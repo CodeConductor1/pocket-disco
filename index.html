@@ -1,0 +1,466 @@
+nano ~/stream-player/index.html
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MacBook-Pro-van-Esski:icecast sjoerd$ icecast -c ~/icecast/icecast.xml -b
+Starting icecast2
+Detaching from the console
+MacBook-Pro-van-Esski:icecast sjoerd$ [2025-10-31  14:22:52] WARN 
+CONFIG/_parse_root Warning, <hostname> not configured, using default 
+value "localhost". This will cause problems, e.g. with YP directory 
+listings.
+[2025-10-31  14:22:52] WARN CONFIG/_parse_root Warning, <location> not 
+configured, using default value "Earth".
+[2025-10-31  14:22:52] WARN CONFIG/_parse_root Warning, <admin> contact 
+not configured, using default value "icemaster@localhost".
+[2025-10-31  14:22:52] WARN fserve/fserve_recheck_mime_types Cannot open 
+mime types file /etc/mime.types
+cd ~
+MacBook-Pro-van-Esski:~ sjoerd$ mkdir stream-player
+MacBook-Pro-van-Esski:~ sjoerd$ cd stream-player
+MacBook-Pro-van-Esski:stream-player sjoerd$ nano index.html
+MacBook-Pro-van-Esski:stream-player sjoerd$ open -a Firefox index.html
+MacBook-Pro-van-Esski:stream-player sjoerd$ nano 
+~/stream-player/index.html
+MacBook-Pro-van-Esski:stream-player sjoerd$ nano 
+~/stream-player/index.html
+MacBook-Pro-van-Esski:stream-player sjoerd$     <title>Pocket 
+Disco</title>
+-bash: syntax error near unexpected token `newline'
+MacBook-Pro-van-Esski:stream-player sjoerd$ nano 
+~/stream-player/index.html
+MacBook-Pro-van-Esski:stream-player sjoerd$ nano 
+~/stream-player/index.html
+
+  UW PICO 5.09              File: /Users/sjoerd/stream-player/index.html  
+              
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, 
+initial-scale=1.0">
+<title>Pocket Disco</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 
+Arial,
+sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 
+100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: white;
+        }
+
+        header {
+            padding: 20px;
+            text-align: center;
+            background: rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        .channels {
+            flex: 1;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 600px;
+            margin: 0 auto;
+            width: 100%;
+        }
+
+        .channel {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 20px;
+
+^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C 
+Cur Pos    
+^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T 
+To Spell   
+<!DOCTYPE 
+html> <html 
+lang="en"> <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pocket Disco</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 
+sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            color: white;
+        }
+        
+        header {
+            padding: 20px;
+            text-align: center;
+            background: rgba(0,0,0,0.2);
+        }
+        
+        h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        
+        .channels {
+            flex: 1;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 600px;
+            margin: 0 auto;
+            width: 100%;
+        }
+        
+        .channel {
+            background: rgba(255,255,255,0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 2px solid transparent;
+        }
+        
+        .channel:active {
+            transform: scale(0.98);
+        }
+        
+        .channel.active {
+            background: rgba(255,255,255,0.25);
+            border-color: white;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+        }
+        
+        .channel-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 10px;
+        }
+        
+        .channel-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+        
+        .ch1 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
+        .ch2 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
+        .ch3 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
+        .ch4 { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
+        
+        .channel-info {
+            flex: 1;
+        }
+        
+        .channel-name {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        
+        .channel-status {
+            font-size: 13px;
+            opacity: 0.9;
+        }
+        
+        .play-icon {
+            font-size: 28px;
+            opacity: 0.8;
+        }
+        
+        .channel.active .play-icon {
+            opacity: 1;
+        }
+        
+        .now-playing {
+            background: rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            display: none;
+        }
+        
+        .now-playing.active {
+            display: block;
+        }
+        
+        .now-playing-content {
+            max-width: 600px;
+            margin: 0 auto;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        
+        .np-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+        
+        .np-info {
+            flex: 1;
+            min-width: 0;
+        }
+        
+        .np-title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 4px;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        .np-subtitle {
+            font-size: 13px;
+            opacity: 0.8;
+        }
+        
+        .stop-btn {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            width: 44px;
+            height: 44px;
+            border-radius: 22px;
+            font-size: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        
+        .stop-btn:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body>
+    <header>
+<h1>🎵 Pocket Disco</h1>
+        <div class="subtitle">Choose your vibe</div>
+    </header>
+    
+    <div class="channels">
+        <div class="channel" data-channel="1" 
+data-url="http://localhost:8000/channel1">
+            <div class="channel-header">
+                <div class="channel-icon ch1">🎹</div>
+                <div class="channel-info">
+                    <div class="channel-name">House/Electronic</div>
+                    <div class="channel-status">Ready to stream</div>
+                </div>
+                <div class="play-icon">▶</div>
+            </div>
+        </div>
+        
+        <div class="channel" data-channel="2" 
+data-url="http://localhost:8000/channel2">
+            <div class="channel-header">
+                <div class="channel-icon ch2">🎤</div>
+                <div class="channel-info">
+                    <div class="channel-name">Hip Hop/R&B</div>
+                    <div class="channel-status">Ready to stream</div>
+                </div>
+                <div class="play-icon">▶</div>
+            </div>
+        </div>
+        
+        <div class="channel" data-channel="3" 
+data-url="http://localhost:8000/channel3">
+            <div class="channel-header">
+                <div class="channel-icon ch3">🎸</div>
+                <div class="channel-info">
+                    <div class="channel-name">Alternative</div>
+                    <div class="channel-status">Ready to stream</div>
+                </div>
+                <div class="play-icon">▶</div>
+            </div>
+        </div>
+        
+        <div class="channel" data-channel="4" 
+data-url="http://localhost:8000/channel4">
+            <div class="channel-header">
+                <div class="channel-icon ch4">🎷</div>
+                <div class="channel-info">
+                    <div class="channel-name">Reggae</div>
+                    <div class="channel-status">Ready to stream</div>
+                </div>
+                <div class="play-icon">▶</div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="now-playing">
+        <div class="now-playing-content">
+            <div class="np-icon ch1">🎹</div>
+            <div class="np-info">
+                <div class="np-title">Channel Name</div>
+                <div class="np-subtitle">Now Playing</div>
+            </div>
+            <button class="stop-btn">⏹</button>
+        </div>
+    </div>
+    
+    <audio id="player"></audio>
+    
+    <script>
+        const player = document.getElementById('player');
+        const channels = document.querySelectorAll('.channel');
+        const nowPlaying = document.querySelector('.now-playing');
+        const npIcon = document.querySelector('.np-icon');
+        const npTitle = document.querySelector('.np-title');
+        const stopBtn = document.querySelector('.stop-btn');
+        
+        let currentChannel = null;
+        
+        channels.forEach(channel => {
+            channel.addEventListener('click', () => {
+                const channelNum = channel.dataset.channel;
+                const url = channel.dataset.url;
+                const name = channel.querySelector('.channel-name').textContent;
+                const iconClass = 
+channel.querySelector('.channel-icon').className.split(' ')[1];
+                const icon = channel.querySelector('.channel-icon').textContent;
+                
+                // Remove active from all
+                channels.forEach(ch => ch.classList.remove('active'));
+                
+                // Set active
+                channel.classList.add('active');
+                
+                // Update now playing
+                npIcon.className = 'np-icon ' + iconClass;
+                npIcon.textContent = icon;
+                npTitle.textContent = name;
+                nowPlaying.classList.add('active');
+                
+                // Play stream
+                player.src = url;
+                player.play();
+                
+                currentChannel = channelNum;
+            });
+        });
+        
+        stopBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            player.pause();
+            player.src = '';
+            channels.forEach(ch => ch.classList.remove('active'));
+            nowPlaying.classList.remove('active');
+            currentChannel = null;
+        });
+    </script>
+</body>
+</html>
