@@ -1,104 +1,9 @@
-nano ~/stream-player/index.html
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-MacBook-Pro-van-Esski:icecast sjoerd$ icecast -c ~/icecast/icecast.xml -b
-Starting icecast2
-Detaching from the console
-MacBook-Pro-van-Esski:icecast sjoerd$ [2025-10-31  14:22:52] WARN 
-CONFIG/_parse_root Warning, <hostname> not configured, using default 
-value "localhost". This will cause problems, e.g. with YP directory 
-listings.
-[2025-10-31  14:22:52] WARN CONFIG/_parse_root Warning, <location> not 
-configured, using default value "Earth".
-[2025-10-31  14:22:52] WARN CONFIG/_parse_root Warning, <admin> contact 
-not configured, using default value "icemaster@localhost".
-[2025-10-31  14:22:52] WARN fserve/fserve_recheck_mime_types Cannot open 
-mime types file /etc/mime.types
-cd ~
-MacBook-Pro-van-Esski:~ sjoerd$ mkdir stream-player
-MacBook-Pro-van-Esski:~ sjoerd$ cd stream-player
-MacBook-Pro-van-Esski:stream-player sjoerd$ nano index.html
-MacBook-Pro-van-Esski:stream-player sjoerd$ open -a Firefox index.html
-MacBook-Pro-van-Esski:stream-player sjoerd$ nano 
-~/stream-player/index.html
-MacBook-Pro-van-Esski:stream-player sjoerd$ nano 
-~/stream-player/index.html
-MacBook-Pro-van-Esski:stream-player sjoerd$     <title>Pocket 
-Disco</title>
--bash: syntax error near unexpected token `newline'
-MacBook-Pro-van-Esski:stream-player sjoerd$ nano 
-~/stream-player/index.html
-MacBook-Pro-van-Esski:stream-player sjoerd$ nano 
-~/stream-player/index.html
-
-  UW PICO 5.09              File: /Users/sjoerd/stream-player/index.html  
-              
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, 
-initial-scale=1.0">
-<title>Pocket Disco</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Fixed Gear Frenzy</title>
     <style>
         * {
             margin: 0;
@@ -107,360 +12,941 @@ initial-scale=1.0">
         }
 
         body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 
-Arial,
-sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 
-100%);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #1a1a2e;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
-            color: white;
-        }
-
-        header {
-            padding: 20px;
-            text-align: center;
-            background: rgba(0,0,0,0.2);
-        }
-
-        h1 {
-            font-size: 28px;
-            margin-bottom: 5px;
-        }
-
-        .subtitle {
-            font-size: 14px;
-            opacity: 0.8;
-        }
-
-        .channels {
-            flex: 1;
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            max-width: 600px;
-            margin: 0 auto;
-            width: 100%;
-        }
-
-        .channel {
-            background: rgba(255,255,255,0.15);
-            backdrop-filter: blur(10px);
-            border-radius: 16px;
-            padding: 20px;
-
-^G Get Help   ^O WriteOut   ^R Read File  ^Y Prev Pg    ^K Cut Text   ^C 
-Cur Pos    
-^X Exit       ^J Justify    ^W Where is   ^V Next Pg    ^U UnCut Text ^T 
-To Spell   
-<!DOCTYPE 
-html> <html 
-lang="en"> <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Pocket Disco</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, 
-sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            color: white;
-        }
-        
-        header {
-            padding: 20px;
-            text-align: center;
-            background: rgba(0,0,0,0.2);
-        }
-        
-        h1 {
-            font-size: 28px;
-            margin-bottom: 5px;
-        }
-        
-        .subtitle {
-            font-size: 14px;
-            opacity: 0.8;
-        }
-        
-        .channels {
-            flex: 1;
-            padding: 20px;
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-            max-width: 600px;
-            margin: 0 auto;
-            width: 100%;
-        }
-        
-        .channel {
-            background: rgba(255,255,255,0.15);
-            backdrop-filter: blur(10px);
-            border-radius: 16px;
-            padding: 20px;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            border: 2px solid transparent;
-        }
-        
-        .channel:active {
-            transform: scale(0.98);
-        }
-        
-        .channel.active {
-            background: rgba(255,255,255,0.25);
-            border-color: white;
-            box-shadow: 0 8px 32px rgba(0,0,0,0.3);
-        }
-        
-        .channel-header {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-            margin-bottom: 10px;
-        }
-        
-        .channel-icon {
-            width: 50px;
-            height: 50px;
-            border-radius: 12px;
-            display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 24px;
-            flex-shrink: 0;
+            overflow: hidden;
+            touch-action: none;
         }
-        
-        .ch1 { background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); }
-        .ch2 { background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); }
-        .ch3 { background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%); }
-        .ch4 { background: linear-gradient(135deg, #fa709a 0%, #fee140 100%); }
-        
-        .channel-info {
-            flex: 1;
+
+        #gameContainer {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
         }
-        
-        .channel-name {
-            font-size: 18px;
-            font-weight: 600;
-            margin-bottom: 4px;
+
+        canvas {
+            display: block;
+            background: linear-gradient(180deg, #87CEEB 0%, #E0F6FF 100%);
+            border-radius: 8px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.5);
+            width: 100%;
+            height: auto;
         }
-        
-        .channel-status {
-            font-size: 13px;
-            opacity: 0.9;
+
+        #ui {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            right: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            pointer-events: none;
+            z-index: 10;
         }
-        
-        .play-icon {
-            font-size: 28px;
-            opacity: 0.8;
+
+        .stat {
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
         }
-        
-        .channel.active .play-icon {
-            opacity: 1;
+
+        #speedometer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
         }
-        
-        .now-playing {
-            background: rgba(0,0,0,0.3);
-            backdrop-filter: blur(10px);
-            padding: 20px;
-            position: fixed;
-            bottom: 0;
+
+        #speedBar {
+            width: 100px;
+            height: 8px;
+            background: rgba(255,255,255,0.3);
+            border-radius: 4px;
+            margin-top: 4px;
+            overflow: hidden;
+        }
+
+        #speedFill {
+            height: 100%;
+            background: linear-gradient(90deg, #4ade80, #fbbf24, #ef4444);
+            border-radius: 4px;
+            transition: width 0.1s;
+        }
+
+        #overlay {
+            position: absolute;
+            top: 0;
             left: 0;
             right: 0;
+            bottom: 0;
+            background: rgba(0,0,0,0.85);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        #overlay.hidden {
             display: none;
         }
-        
-        .now-playing.active {
-            display: block;
+
+        #overlay h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
         }
-        
-        .now-playing-content {
-            max-width: 600px;
-            margin: 0 auto;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-        
-        .np-icon {
-            width: 50px;
-            height: 50px;
-            border-radius: 10px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
+
+        #overlay h2 {
             font-size: 24px;
-            flex-shrink: 0;
+            margin-bottom: 20px;
+            color: #ef4444;
         }
-        
-        .np-info {
-            flex: 1;
-            min-width: 0;
+
+        #overlay p {
+            font-size: 14px;
+            margin-bottom: 8px;
+            opacity: 0.9;
+            max-width: 400px;
         }
-        
-        .np-title {
-            font-size: 16px;
-            font-weight: 600;
-            margin-bottom: 4px;
-            white-space: nowrap;
-            overflow: hidden;
-            text-overflow: ellipsis;
+
+        #overlay .controls {
+            background: rgba(255,255,255,0.1);
+            padding: 15px 25px;
+            border-radius: 12px;
+            margin: 20px 0;
         }
-        
-        .np-subtitle {
-            font-size: 13px;
-            opacity: 0.8;
+
+        #overlay .controls p {
+            margin: 5px 0;
         }
-        
-        .stop-btn {
-            background: rgba(255,255,255,0.2);
+
+        #startBtn, #restartBtn {
+            background: linear-gradient(135deg, #667eea, #764ba2);
             border: none;
             color: white;
-            width: 44px;
-            height: 44px;
-            border-radius: 22px;
+            padding: 15px 40px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+            margin-top: 20px;
+        }
+
+        #startBtn:hover, #restartBtn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.5);
+        }
+
+        .trick-popup {
+            position: absolute;
+            color: #fbbf24;
+            font-weight: bold;
             font-size: 20px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+            animation: popUp 1s ease-out forwards;
+            pointer-events: none;
+        }
+
+        @keyframes popUp {
+            0% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-50px) scale(1.2); opacity: 0; }
+        }
+
+        #mobileControls {
+            display: none;
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            justify-content: space-between;
+            pointer-events: auto;
+            z-index: 10;
+        }
+
+        .mobileBtn {
+            background: rgba(255,255,255,0.2);
+            border: 2px solid rgba(255,255,255,0.4);
+            color: white;
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            font-size: 12px;
+            font-weight: bold;
             cursor: pointer;
             display: flex;
+            flex-direction: column;
             align-items: center;
             justify-content: center;
-            flex-shrink: 0;
+            -webkit-tap-highlight-color: transparent;
         }
-        
-        .stop-btn:active {
-            transform: scale(0.95);
+
+        .mobileBtn span {
+            font-size: 24px;
+        }
+
+        .mobileBtn.active {
+            background: rgba(255,255,255,0.4);
+        }
+
+        @media (max-width: 600px) {
+            #mobileControls {
+                display: flex;
+            }
+            .stat {
+                font-size: 12px;
+                padding: 6px 12px;
+            }
+            #overlay h1 {
+                font-size: 28px;
+            }
+        }
+
+        #finalStats {
+            background: rgba(255,255,255,0.1);
+            padding: 15px 25px;
+            border-radius: 12px;
+            margin: 15px 0;
+        }
+
+        #finalStats p {
+            margin: 8px 0;
+            font-size: 16px;
+        }
+
+        .highlight {
+            color: #4ade80;
+            font-weight: bold;
         }
     </style>
 </head>
 <body>
-    <header>
-<h1>🎵 Pocket Disco</h1>
-        <div class="subtitle">Choose your vibe</div>
-    </header>
-    
-    <div class="channels">
-        <div class="channel" data-channel="1" 
-data-url="http://localhost:8000/channel1">
-            <div class="channel-header">
-                <div class="channel-icon ch1">🎹</div>
-                <div class="channel-info">
-                    <div class="channel-name">House/Electronic</div>
-                    <div class="channel-status">Ready to stream</div>
-                </div>
-                <div class="play-icon">▶</div>
+    <div id="gameContainer">
+        <canvas id="game" width="800" height="500"></canvas>
+
+        <div id="ui">
+            <div class="stat" id="score">Score: 0</div>
+            <div class="stat" id="speedometer">
+                Speed: 0 km/h
+                <div id="speedBar"><div id="speedFill"></div></div>
             </div>
+            <div class="stat" id="distance">0m</div>
         </div>
-        
-        <div class="channel" data-channel="2" 
-data-url="http://localhost:8000/channel2">
-            <div class="channel-header">
-                <div class="channel-icon ch2">🎤</div>
-                <div class="channel-info">
-                    <div class="channel-name">Hip Hop/R&B</div>
-                    <div class="channel-status">Ready to stream</div>
-                </div>
-                <div class="play-icon">▶</div>
-            </div>
+
+        <div id="mobileControls">
+            <button class="mobileBtn" id="brakeBtn">
+                <span>&#x1F6D1;</span>
+                SKID
+            </button>
+            <button class="mobileBtn" id="jumpBtn">
+                <span>&#x2B06;</span>
+                JUMP
+            </button>
+            <button class="mobileBtn" id="pedalBtn">
+                <span>&#x1F6B4;</span>
+                PEDAL
+            </button>
         </div>
-        
-        <div class="channel" data-channel="3" 
-data-url="http://localhost:8000/channel3">
-            <div class="channel-header">
-                <div class="channel-icon ch3">🎸</div>
-                <div class="channel-info">
-                    <div class="channel-name">Alternative</div>
-                    <div class="channel-status">Ready to stream</div>
-                </div>
-                <div class="play-icon">▶</div>
+
+        <div id="overlay">
+            <h1>Fixed Gear Frenzy</h1>
+            <p>Ride your fixie through the urban jungle!</p>
+
+            <div class="controls">
+                <p><strong>UP / W / SPACE</strong> - Jump</p>
+                <p><strong>RIGHT / D</strong> - Pedal faster</p>
+                <p><strong>DOWN / S</strong> - Skid brake</p>
+                <p><em>Fixed gear = no coasting! Keep pedaling!</em></p>
             </div>
-        </div>
-        
-        <div class="channel" data-channel="4" 
-data-url="http://localhost:8000/channel4">
-            <div class="channel-header">
-                <div class="channel-icon ch4">🎷</div>
-                <div class="channel-info">
-                    <div class="channel-name">Reggae</div>
-                    <div class="channel-status">Ready to stream</div>
-                </div>
-                <div class="play-icon">▶</div>
-            </div>
+
+            <p>Avoid obstacles, do skid tricks, and go the distance!</p>
+
+            <button id="startBtn">START RIDING</button>
         </div>
     </div>
-    
-    <div class="now-playing">
-        <div class="now-playing-content">
-            <div class="np-icon ch1">🎹</div>
-            <div class="np-info">
-                <div class="np-title">Channel Name</div>
-                <div class="np-subtitle">Now Playing</div>
-            </div>
-            <button class="stop-btn">⏹</button>
-        </div>
-    </div>
-    
-    <audio id="player"></audio>
-    
+
     <script>
-        const player = document.getElementById('player');
-        const channels = document.querySelectorAll('.channel');
-        const nowPlaying = document.querySelector('.now-playing');
-        const npIcon = document.querySelector('.np-icon');
-        const npTitle = document.querySelector('.np-title');
-        const stopBtn = document.querySelector('.stop-btn');
-        
-        let currentChannel = null;
-        
-        channels.forEach(channel => {
-            channel.addEventListener('click', () => {
-                const channelNum = channel.dataset.channel;
-                const url = channel.dataset.url;
-                const name = channel.querySelector('.channel-name').textContent;
-                const iconClass = 
-channel.querySelector('.channel-icon').className.split(' ')[1];
-                const icon = channel.querySelector('.channel-icon').textContent;
-                
-                // Remove active from all
-                channels.forEach(ch => ch.classList.remove('active'));
-                
-                // Set active
-                channel.classList.add('active');
-                
-                // Update now playing
-                npIcon.className = 'np-icon ' + iconClass;
-                npIcon.textContent = icon;
-                npTitle.textContent = name;
-                nowPlaying.classList.add('active');
-                
-                // Play stream
-                player.src = url;
-                player.play();
-                
-                currentChannel = channelNum;
+        const canvas = document.getElementById('game');
+        const ctx = canvas.getContext('2d');
+        const overlay = document.getElementById('overlay');
+        const startBtn = document.getElementById('startBtn');
+        const scoreDisplay = document.getElementById('score');
+        const speedDisplay = document.getElementById('speedometer');
+        const speedFill = document.getElementById('speedFill');
+        const distanceDisplay = document.getElementById('distance');
+
+        // Game state
+        let gameRunning = false;
+        let score = 0;
+        let distance = 0;
+        let groundY = 400;
+
+        // Player (cyclist on fixie)
+        const player = {
+            x: 150,
+            y: groundY,
+            width: 60,
+            height: 70,
+            velocityY: 0,
+            speed: 5,
+            maxSpeed: 15,
+            minSpeed: 2,
+            isJumping: false,
+            isSkidding: false,
+            pedalAngle: 0,
+            wheelAngle: 0,
+            skidTime: 0,
+            skidLength: 0
+        };
+
+        // Obstacles
+        let obstacles = [];
+        const obstacleTypes = [
+            { type: 'pothole', width: 40, height: 15, color: '#333', groundLevel: true },
+            { type: 'cone', width: 25, height: 40, color: '#ff6b35', groundLevel: true },
+            { type: 'car', width: 120, height: 50, color: '#e74c3c', groundLevel: true },
+            { type: 'bench', width: 70, height: 35, color: '#8B4513', groundLevel: true },
+            { type: 'bird', width: 30, height: 20, color: '#333', groundLevel: false }
+        ];
+
+        // Skid marks
+        let skidMarks = [];
+
+        // Buildings (background)
+        let buildings = [];
+
+        // Clouds
+        let clouds = [];
+
+        // Controls
+        const keys = {
+            up: false,
+            down: false,
+            right: false
+        };
+
+        // Initialize game elements
+        function init() {
+            // Generate initial buildings
+            buildings = [];
+            for (let i = 0; i < 10; i++) {
+                buildings.push({
+                    x: i * 150,
+                    width: 80 + Math.random() * 60,
+                    height: 100 + Math.random() * 150,
+                    color: `hsl(${200 + Math.random() * 40}, 20%, ${30 + Math.random() * 20}%)`
+                });
+            }
+
+            // Generate initial clouds
+            clouds = [];
+            for (let i = 0; i < 5; i++) {
+                clouds.push({
+                    x: i * 200,
+                    y: 30 + Math.random() * 80,
+                    width: 60 + Math.random() * 40,
+                    speed: 0.2 + Math.random() * 0.3
+                });
+            }
+
+            // Reset player
+            player.y = groundY;
+            player.velocityY = 0;
+            player.speed = 5;
+            player.isJumping = false;
+            player.isSkidding = false;
+            player.pedalAngle = 0;
+            player.wheelAngle = 0;
+            player.skidTime = 0;
+
+            // Clear obstacles and skid marks
+            obstacles = [];
+            skidMarks = [];
+            score = 0;
+            distance = 0;
+        }
+
+        // Spawn obstacle
+        function spawnObstacle() {
+            const type = obstacleTypes[Math.floor(Math.random() * obstacleTypes.length)];
+            const obstacle = {
+                ...type,
+                x: canvas.width + 50,
+                y: type.groundLevel ? groundY + player.height - type.height : 150 + Math.random() * 100,
+                passed: false
+            };
+            obstacles.push(obstacle);
+        }
+
+        // Draw cloud
+        function drawCloud(cloud) {
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+            ctx.beginPath();
+            ctx.arc(cloud.x, cloud.y, cloud.width * 0.3, 0, Math.PI * 2);
+            ctx.arc(cloud.x + cloud.width * 0.3, cloud.y - 10, cloud.width * 0.35, 0, Math.PI * 2);
+            ctx.arc(cloud.x + cloud.width * 0.6, cloud.y, cloud.width * 0.3, 0, Math.PI * 2);
+            ctx.fill();
+        }
+
+        // Draw building
+        function drawBuilding(building) {
+            ctx.fillStyle = building.color;
+            ctx.fillRect(building.x, groundY + player.height - building.height, building.width, building.height);
+
+            // Windows
+            ctx.fillStyle = 'rgba(255, 255, 200, 0.6)';
+            const windowSize = 10;
+            const windowGap = 20;
+            for (let wy = groundY + player.height - building.height + 15; wy < groundY + player.height - 20; wy += windowGap) {
+                for (let wx = building.x + 10; wx < building.x + building.width - 15; wx += windowGap) {
+                    ctx.fillRect(wx, wy, windowSize, windowSize);
+                }
+            }
+        }
+
+        // Draw cyclist on fixed gear bike
+        function drawPlayer() {
+            const px = player.x;
+            const py = player.y;
+
+            // Skid effect
+            if (player.isSkidding && !player.isJumping) {
+                ctx.fillStyle = 'rgba(50, 50, 50, 0.3)';
+                ctx.beginPath();
+                ctx.ellipse(px + 30, py + player.height - 5, 25, 8, 0, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            ctx.save();
+            ctx.translate(px, py);
+
+            // Bike frame
+            const frameColor = '#2d3436';
+            const accentColor = '#e17055';
+
+            // Wheels
+            const wheelRadius = 18;
+            const rearWheelX = 15;
+            const frontWheelX = 50;
+            const wheelY = player.height - wheelRadius;
+
+            // Wheel rotation based on speed (fixed gear - always rotating with speed)
+            player.wheelAngle += player.speed * 0.15;
+
+            // Draw wheels
+            [rearWheelX, frontWheelX].forEach(wx => {
+                // Tire
+                ctx.strokeStyle = '#333';
+                ctx.lineWidth = 4;
+                ctx.beginPath();
+                ctx.arc(wx, wheelY, wheelRadius, 0, Math.PI * 2);
+                ctx.stroke();
+
+                // Rim
+                ctx.strokeStyle = '#888';
+                ctx.lineWidth = 2;
+                ctx.beginPath();
+                ctx.arc(wx, wheelY, wheelRadius - 3, 0, Math.PI * 2);
+                ctx.stroke();
+
+                // Spokes
+                ctx.strokeStyle = '#aaa';
+                ctx.lineWidth = 1;
+                for (let i = 0; i < 8; i++) {
+                    const angle = player.wheelAngle + (i * Math.PI / 4);
+                    ctx.beginPath();
+                    ctx.moveTo(wx, wheelY);
+                    ctx.lineTo(
+                        wx + Math.cos(angle) * (wheelRadius - 4),
+                        wheelY + Math.sin(angle) * (wheelRadius - 4)
+                    );
+                    ctx.stroke();
+                }
             });
+
+            // Frame
+            ctx.strokeStyle = frameColor;
+            ctx.lineWidth = 4;
+            ctx.lineCap = 'round';
+
+            // Main triangle
+            ctx.beginPath();
+            ctx.moveTo(rearWheelX, wheelY); // rear hub
+            ctx.lineTo(32, wheelY - 30); // top tube junction
+            ctx.lineTo(frontWheelX, wheelY); // front hub
+            ctx.moveTo(32, wheelY - 30);
+            ctx.lineTo(rearWheelX, wheelY);
+            ctx.stroke();
+
+            // Seat tube
+            ctx.beginPath();
+            ctx.moveTo(25, wheelY - 5);
+            ctx.lineTo(28, wheelY - 40);
+            ctx.stroke();
+
+            // Seat
+            ctx.fillStyle = '#2d3436';
+            ctx.fillRect(22, wheelY - 45, 15, 5);
+
+            // Handlebars
+            ctx.strokeStyle = accentColor;
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.moveTo(frontWheelX, wheelY);
+            ctx.lineTo(48, wheelY - 35);
+            ctx.lineTo(42, wheelY - 38);
+            ctx.moveTo(48, wheelY - 35);
+            ctx.lineTo(54, wheelY - 38);
+            ctx.stroke();
+
+            // Pedals and cranks (fixed gear - always spinning with wheels!)
+            const crankX = 25;
+            const crankY = wheelY;
+            const crankLength = 12;
+
+            // In fixed gear, pedals are locked to wheel rotation
+            player.pedalAngle = player.wheelAngle * 0.7;
+
+            ctx.strokeStyle = '#666';
+            ctx.lineWidth = 3;
+            ctx.beginPath();
+            ctx.moveTo(
+                crankX + Math.cos(player.pedalAngle) * crankLength,
+                crankY + Math.sin(player.pedalAngle) * crankLength
+            );
+            ctx.lineTo(crankX, crankY);
+            ctx.lineTo(
+                crankX + Math.cos(player.pedalAngle + Math.PI) * crankLength,
+                crankY + Math.sin(player.pedalAngle + Math.PI) * crankLength
+            );
+            ctx.stroke();
+
+            // Pedals
+            ctx.fillStyle = '#444';
+            ctx.fillRect(
+                crankX + Math.cos(player.pedalAngle) * crankLength - 4,
+                crankY + Math.sin(player.pedalAngle) * crankLength - 2,
+                8, 4
+            );
+            ctx.fillRect(
+                crankX + Math.cos(player.pedalAngle + Math.PI) * crankLength - 4,
+                crankY + Math.sin(player.pedalAngle + Math.PI) * crankLength - 2,
+                8, 4
+            );
+
+            // Rider
+            const riderX = 28;
+            const riderY = wheelY - 45;
+
+            // Body
+            ctx.fillStyle = '#3498db';
+            ctx.beginPath();
+            ctx.ellipse(riderX, riderY + 15, 8, 12, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Head
+            ctx.fillStyle = '#ffeaa7';
+            ctx.beginPath();
+            ctx.arc(riderX + 5, riderY - 2, 8, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Helmet
+            ctx.fillStyle = accentColor;
+            ctx.beginPath();
+            ctx.ellipse(riderX + 5, riderY - 6, 9, 6, -0.3, Math.PI, 0);
+            ctx.fill();
+
+            // Arms reaching to handlebars
+            ctx.strokeStyle = '#ffeaa7';
+            ctx.lineWidth = 4;
+            ctx.beginPath();
+            ctx.moveTo(riderX + 5, riderY + 10);
+            ctx.lineTo(48, wheelY - 35);
+            ctx.stroke();
+
+            // Legs following pedals
+            ctx.strokeStyle = '#2d3436';
+            ctx.lineWidth = 5;
+
+            // Leg to front pedal
+            ctx.beginPath();
+            ctx.moveTo(riderX, riderY + 20);
+            ctx.lineTo(
+                crankX + Math.cos(player.pedalAngle) * crankLength,
+                crankY + Math.sin(player.pedalAngle) * crankLength
+            );
+            ctx.stroke();
+
+            ctx.restore();
+        }
+
+        // Draw obstacle
+        function drawObstacle(obs) {
+            ctx.save();
+
+            if (obs.type === 'pothole') {
+                ctx.fillStyle = '#222';
+                ctx.beginPath();
+                ctx.ellipse(obs.x + obs.width/2, obs.y + obs.height/2, obs.width/2, obs.height/2, 0, 0, Math.PI * 2);
+                ctx.fill();
+            } else if (obs.type === 'cone') {
+                ctx.fillStyle = obs.color;
+                ctx.beginPath();
+                ctx.moveTo(obs.x + obs.width/2, obs.y);
+                ctx.lineTo(obs.x + obs.width, obs.y + obs.height);
+                ctx.lineTo(obs.x, obs.y + obs.height);
+                ctx.closePath();
+                ctx.fill();
+                // Stripes
+                ctx.fillStyle = 'white';
+                ctx.fillRect(obs.x + obs.width/2 - 8, obs.y + obs.height * 0.3, 16, 6);
+                ctx.fillRect(obs.x + obs.width/2 - 10, obs.y + obs.height * 0.6, 20, 6);
+            } else if (obs.type === 'car') {
+                // Car body
+                ctx.fillStyle = obs.color;
+                ctx.fillRect(obs.x, obs.y + 15, obs.width, obs.height - 15);
+                // Car top
+                ctx.fillRect(obs.x + 20, obs.y, obs.width - 40, 20);
+                // Windows
+                ctx.fillStyle = '#87CEEB';
+                ctx.fillRect(obs.x + 25, obs.y + 3, 30, 14);
+                ctx.fillRect(obs.x + 60, obs.y + 3, 30, 14);
+                // Wheels
+                ctx.fillStyle = '#333';
+                ctx.beginPath();
+                ctx.arc(obs.x + 25, obs.y + obs.height, 10, 0, Math.PI * 2);
+                ctx.arc(obs.x + obs.width - 25, obs.y + obs.height, 10, 0, Math.PI * 2);
+                ctx.fill();
+            } else if (obs.type === 'bench') {
+                ctx.fillStyle = obs.color;
+                ctx.fillRect(obs.x, obs.y, obs.width, 8);
+                ctx.fillRect(obs.x + 5, obs.y + 8, 8, obs.height - 8);
+                ctx.fillRect(obs.x + obs.width - 13, obs.y + 8, 8, obs.height - 8);
+            } else if (obs.type === 'bird') {
+                ctx.fillStyle = obs.color;
+                // Body
+                ctx.beginPath();
+                ctx.ellipse(obs.x + obs.width/2, obs.y + obs.height/2, obs.width/2, obs.height/3, 0, 0, Math.PI * 2);
+                ctx.fill();
+                // Wings
+                ctx.beginPath();
+                ctx.moveTo(obs.x + obs.width/2, obs.y + obs.height/2);
+                ctx.lineTo(obs.x - 5, obs.y);
+                ctx.lineTo(obs.x + 10, obs.y + obs.height/2);
+                ctx.fill();
+            }
+
+            ctx.restore();
+        }
+
+        // Draw skid marks
+        function drawSkidMarks() {
+            skidMarks.forEach(mark => {
+                ctx.fillStyle = `rgba(40, 40, 40, ${mark.alpha})`;
+                ctx.fillRect(mark.x, mark.y, mark.width, 3);
+            });
+        }
+
+        // Show trick popup
+        function showTrickPopup(text, points) {
+            const popup = document.createElement('div');
+            popup.className = 'trick-popup';
+            popup.textContent = `${text} +${points}`;
+            popup.style.left = (player.x + 50) + 'px';
+            popup.style.top = (player.y - 20) + 'px';
+            document.getElementById('gameContainer').appendChild(popup);
+
+            setTimeout(() => popup.remove(), 1000);
+        }
+
+        // Update game
+        function update() {
+            if (!gameRunning) return;
+
+            // Fixed gear physics - speed naturally decreases (friction/resistance)
+            if (!keys.right) {
+                player.speed = Math.max(player.minSpeed, player.speed - 0.02);
+            }
+
+            // Pedaling (accelerate)
+            if (keys.right && !player.isSkidding) {
+                player.speed = Math.min(player.maxSpeed, player.speed + 0.08);
+            }
+
+            // Skid braking (fixed gear style!)
+            if (keys.down && !player.isJumping) {
+                player.isSkidding = true;
+                player.speed = Math.max(player.minSpeed, player.speed - 0.15);
+                player.skidTime++;
+
+                // Add skid mark
+                if (player.skidTime % 3 === 0) {
+                    skidMarks.push({
+                        x: player.x + 15,
+                        y: groundY + player.height - 5,
+                        width: 5 + Math.random() * 10,
+                        alpha: 0.5
+                    });
+                    player.skidLength++;
+                }
+            } else {
+                if (player.isSkidding && player.skidLength > 10) {
+                    // Bonus for long skid!
+                    const skidBonus = Math.floor(player.skidLength * 2);
+                    score += skidBonus;
+                    showTrickPopup('SKID!', skidBonus);
+                }
+                player.isSkidding = false;
+                player.skidTime = 0;
+                player.skidLength = 0;
+            }
+
+            // Jumping
+            if (keys.up && !player.isJumping) {
+                player.velocityY = -15;
+                player.isJumping = true;
+            }
+
+            // Gravity
+            player.velocityY += 0.8;
+            player.y += player.velocityY;
+
+            // Ground collision
+            if (player.y >= groundY) {
+                player.y = groundY;
+                player.velocityY = 0;
+                if (player.isJumping) {
+                    player.isJumping = false;
+                }
+            }
+
+            // Update distance
+            distance += player.speed * 0.1;
+
+            // Move and update obstacles
+            obstacles.forEach((obs, i) => {
+                obs.x -= player.speed;
+
+                // Floating obstacles (birds) have slight movement
+                if (obs.type === 'bird') {
+                    obs.y += Math.sin(Date.now() * 0.005 + i) * 0.5;
+                }
+
+                // Check collision
+                if (!obs.passed &&
+                    player.x < obs.x + obs.width &&
+                    player.x + player.width > obs.x &&
+                    player.y < obs.y + obs.height &&
+                    player.y + player.height > obs.y) {
+                    gameOver();
+                }
+
+                // Score for passing obstacles
+                if (!obs.passed && obs.x + obs.width < player.x) {
+                    obs.passed = true;
+                    score += 10;
+                }
+            });
+
+            // Remove off-screen obstacles
+            obstacles = obstacles.filter(obs => obs.x > -150);
+
+            // Spawn new obstacles
+            if (obstacles.length === 0 || obstacles[obstacles.length - 1].x < canvas.width - 300 - Math.random() * 200) {
+                spawnObstacle();
+            }
+
+            // Update skid marks
+            skidMarks.forEach(mark => {
+                mark.x -= player.speed;
+                mark.alpha -= 0.002;
+            });
+            skidMarks = skidMarks.filter(mark => mark.alpha > 0 && mark.x > -50);
+
+            // Update buildings
+            buildings.forEach(building => {
+                building.x -= player.speed * 0.3;
+            });
+
+            // Recycle buildings
+            const lastBuilding = buildings[buildings.length - 1];
+            if (lastBuilding.x + lastBuilding.width < canvas.width + 200) {
+                buildings.push({
+                    x: lastBuilding.x + 100 + Math.random() * 50,
+                    width: 80 + Math.random() * 60,
+                    height: 100 + Math.random() * 150,
+                    color: `hsl(${200 + Math.random() * 40}, 20%, ${30 + Math.random() * 20}%)`
+                });
+            }
+            buildings = buildings.filter(b => b.x + b.width > -100);
+
+            // Update clouds
+            clouds.forEach(cloud => {
+                cloud.x -= player.speed * 0.1 + cloud.speed;
+            });
+
+            // Recycle clouds
+            clouds = clouds.filter(c => c.x + c.width > -100);
+            if (clouds.length < 5) {
+                clouds.push({
+                    x: canvas.width + 50,
+                    y: 30 + Math.random() * 80,
+                    width: 60 + Math.random() * 40,
+                    speed: 0.2 + Math.random() * 0.3
+                });
+            }
+
+            // Update UI
+            scoreDisplay.textContent = `Score: ${score}`;
+            const speedKmh = Math.round(player.speed * 5);
+            speedDisplay.innerHTML = `Speed: ${speedKmh} km/h<div id="speedBar"><div id="speedFill" style="width: ${(player.speed / player.maxSpeed) * 100}%"></div></div>`;
+            distanceDisplay.textContent = `${Math.floor(distance)}m`;
+        }
+
+        // Draw game
+        function draw() {
+            // Clear canvas
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            // Sky gradient
+            const gradient = ctx.createLinearGradient(0, 0, 0, canvas.height);
+            gradient.addColorStop(0, '#87CEEB');
+            gradient.addColorStop(1, '#E0F6FF');
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Draw clouds
+            clouds.forEach(drawCloud);
+
+            // Draw buildings (background)
+            buildings.forEach(drawBuilding);
+
+            // Ground
+            ctx.fillStyle = '#555';
+            ctx.fillRect(0, groundY + player.height, canvas.width, canvas.height - groundY - player.height);
+
+            // Road
+            ctx.fillStyle = '#333';
+            ctx.fillRect(0, groundY + player.height, canvas.width, 50);
+
+            // Road markings
+            ctx.strokeStyle = '#fff';
+            ctx.lineWidth = 3;
+            ctx.setLineDash([40, 30]);
+            ctx.beginPath();
+            ctx.moveTo(0, groundY + player.height + 25);
+            ctx.lineTo(canvas.width, groundY + player.height + 25);
+            ctx.stroke();
+            ctx.setLineDash([]);
+
+            // Draw skid marks
+            drawSkidMarks();
+
+            // Draw obstacles
+            obstacles.forEach(drawObstacle);
+
+            // Draw player
+            drawPlayer();
+        }
+
+        // Game loop
+        function gameLoop() {
+            update();
+            draw();
+            requestAnimationFrame(gameLoop);
+        }
+
+        // Game over
+        function gameOver() {
+            gameRunning = false;
+
+            overlay.innerHTML = `
+                <h2>Wipeout!</h2>
+                <div id="finalStats">
+                    <p>Distance: <span class="highlight">${Math.floor(distance)}m</span></p>
+                    <p>Final Score: <span class="highlight">${score}</span></p>
+                    <p>Top Speed: <span class="highlight">${Math.round(player.maxSpeed * 5)} km/h</span></p>
+                </div>
+                <p>Keep that fixie rolling!</p>
+                <button id="restartBtn">RIDE AGAIN</button>
+            `;
+            overlay.classList.remove('hidden');
+
+            document.getElementById('restartBtn').addEventListener('click', startGame);
+        }
+
+        // Start game
+        function startGame() {
+            init();
+            overlay.classList.add('hidden');
+            gameRunning = true;
+        }
+
+        // Event listeners
+        document.addEventListener('keydown', e => {
+            if (['ArrowUp', 'KeyW', 'Space'].includes(e.code)) {
+                keys.up = true;
+                e.preventDefault();
+            }
+            if (['ArrowDown', 'KeyS'].includes(e.code)) {
+                keys.down = true;
+                e.preventDefault();
+            }
+            if (['ArrowRight', 'KeyD'].includes(e.code)) {
+                keys.right = true;
+                e.preventDefault();
+            }
         });
-        
-        stopBtn.addEventListener('click', (e) => {
-            e.stopPropagation();
-            player.pause();
-            player.src = '';
-            channels.forEach(ch => ch.classList.remove('active'));
-            nowPlaying.classList.remove('active');
-            currentChannel = null;
+
+        document.addEventListener('keyup', e => {
+            if (['ArrowUp', 'KeyW', 'Space'].includes(e.code)) keys.up = false;
+            if (['ArrowDown', 'KeyS'].includes(e.code)) keys.down = false;
+            if (['ArrowRight', 'KeyD'].includes(e.code)) keys.right = false;
         });
+
+        // Mobile controls
+        const brakeBtn = document.getElementById('brakeBtn');
+        const jumpBtn = document.getElementById('jumpBtn');
+        const pedalBtn = document.getElementById('pedalBtn');
+
+        function setupMobileBtn(btn, key) {
+            btn.addEventListener('touchstart', e => {
+                e.preventDefault();
+                keys[key] = true;
+                btn.classList.add('active');
+            });
+            btn.addEventListener('touchend', e => {
+                e.preventDefault();
+                keys[key] = false;
+                btn.classList.remove('active');
+            });
+        }
+
+        setupMobileBtn(brakeBtn, 'down');
+        setupMobileBtn(jumpBtn, 'up');
+        setupMobileBtn(pedalBtn, 'right');
+
+        // Start button
+        startBtn.addEventListener('click', startGame);
+
+        // Initialize and start game loop
+        init();
+        gameLoop();
     </script>
 </body>
 </html>
